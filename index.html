@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Danny Shop — achadinhos úteis, criativos e estilosos para sua casa, rotina e dia a dia em Tatuí, interior de São Paulo. Consulte pelo WhatsApp.">
+  <meta name="theme-color" content="#6d28d9">
+  <title>Danny Shop | Achadinhos em Tatuí - SP</title>
+  <style>
+    :root{--purple:#6d28d9;--purple2:#8b5cf6;--ink:#211936;--muted:#716b7d;--paper:#faf8ff;--white:#fff;--line:#eee8f7;--pink:#fce7f3}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+    .top{background:#2d174e;color:#f5edff;text-align:center;padding:8px 12px;font-size:.84rem}
+    header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.35rem;letter-spacing:-.7px}.brand-mark{display:grid;place-items:center;width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,var(--purple),#c084fc);color:white;font-size:1.35rem;box-shadow:0 7px 18px #6d28d933}
+    .navlinks{display:flex;gap:24px;color:#5c536b;font-size:.94rem;font-weight:650}.navlinks a:hover{color:var(--purple)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:12px 19px;font-weight:800;background:var(--purple);color:white;cursor:pointer;transition:.2s;box-shadow:0 8px 20px #6d28d926}.btn:hover{transform:translateY(-2px);background:#581cba}.btn.light{background:white;color:var(--purple);box-shadow:none}.btn.small{padding:10px 14px;font-size:.88rem}
+    .hero{padding:68px 0 58px;background:radial-gradient(circle at 80% 20%,#e9d5ff 0,transparent 32%),linear-gradient(120deg,#f5edff,#fff8fc 65%,#f1eaff);overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:35px}.eyebrow{display:inline-block;color:var(--purple);font-weight:850;font-size:.82rem;letter-spacing:1.3px;text-transform:uppercase;background:#ede3ff;padding:7px 12px;border-radius:99px}
+    h1{font-size:clamp(2.5rem,5vw,4.5rem);line-height:1.03;letter-spacing:-2.6px;margin:18px 0}.hero p{font-size:1.1rem;color:#625a70;max-width:590px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+    .hero-art{min-height:330px;border-radius:34px;background:linear-gradient(145deg,#7c3aed,#c084fc 55%,#f0abfc);display:grid;place-items:center;position:relative;box-shadow:0 25px 55px #6d28d933;overflow:hidden}
+    .hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid #ffffff55;border-radius:50%;width:270px;height:270px}.hero-art:after{width:370px;height:370px}
+    .hero-emoji{font-size:clamp(6rem,13vw,10rem);filter:drop-shadow(0 16px 10px #3b076455);z-index:1;transform:rotate(-9deg)}
+    .float{position:absolute;background:white;border-radius:18px;padding:12px 16px;font-weight:850;box-shadow:0 12px 28px #3b076433;z-index:2}.float.one{top:35px;left:24px;transform:rotate(-5deg)}.float.two{right:20px;bottom:38px;transform:rotate(5deg)}
+    .benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:-1px;padding:22px 0}.benefit{background:white;border:1px solid var(--line);border-radius:17px;padding:16px;display:flex;gap:12px;align-items:center}.benefit b{display:block;font-size:.94rem}.benefit span{font-size:1.5rem}.benefit small{color:var(--muted)}
+    section{padding:58px 0}.section-head{text-align:center;margin-bottom:28px}.section-head h2{font-size:clamp(1.8rem,3vw,2.6rem);letter-spacing:-1px;margin:0 0 8px}.section-head p{margin:0;color:var(--muted)}
+    .toolbar{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin:25px 0}.search{flex:1;min-width:220px;max-width:360px;border:1px solid #e4d9f1;border-radius:99px;padding:12px 17px;background:white;font:inherit;outline:none}.search:focus{border-color:var(--purple);box-shadow:0 0 0 3px #6d28d91a}
+    .filters{display:flex;gap:8px;flex-wrap:wrap}.filter{border:1px solid #e5dcef;background:white;color:#5d536b;border-radius:99px;padding:9px 14px;font-weight:750;cursor:pointer}.filter.active,.filter:hover{background:var(--purple);border-color:var(--purple);color:white}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.product{background:white;border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:.22s}.product:hover{transform:translateY(-5px);box-shadow:0 18px 38px #39205d12}
+    .product-visual{height:190px;display:grid;place-items:center;position:relative;background:linear-gradient(135deg,#f2eaff,#fce7f3);overflow:hidden}.product-visual:before{content:"";position:absolute;width:170px;height:170px;border-radius:50%;background:#ffffff8a}.product-emoji{font-size:5.2rem;z-index:1;filter:drop-shadow(0 9px 8px #35204a22)}.tag{position:absolute;top:14px;left:14px;background:#fff;color:var(--purple);padding:6px 10px;border-radius:99px;font-size:.72rem;font-weight:900;z-index:2}
+    .product-body{padding:18px;display:flex;flex-direction:column;flex:1}.category{font-size:.75rem;color:var(--purple);font-weight:850;text-transform:uppercase;letter-spacing:.7px}.product h3{font-size:1.08rem;margin:6px 0}.product p{font-size:.9rem;color:var(--muted);margin:0 0 15px;flex:1}.price{font-size:1.35rem;font-weight:950;letter-spacing:-.5px;margin:0 0 14px}.price small{font-size:.72rem;font-weight:600;color:#82798e;letter-spacing:0}.product .btn{width:100%}
+    .notice{background:#fff7ed;border:1px solid #fed7aa;color:#8a4b13;padding:14px 16px;border-radius:14px;font-size:.88rem;margin:20px 0 0}
+    .local{background:#2d174e;color:white}.local-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}.local h2{font-size:2.2rem;line-height:1.12;margin:0 0 12px}.local p{color:#e5d8f7}.local-card{background:#ffffff12;border:1px solid #ffffff25;padding:24px;border-radius:22px}.local-card strong{font-size:1.1rem}.local-card p{margin-bottom:0}
+    .how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{background:white;border:1px solid var(--line);border-radius:18px;padding:22px}.step i{font-style:normal;display:grid;place-items:center;width:38px;height:38px;background:#ede3ff;color:var(--purple);border-radius:12px;font-weight:900;margin-bottom:12px}.step p{color:var(--muted);font-size:.9rem;margin-bottom:0}
+    footer{background:#1e1235;color:#d9cce9;padding:30px 0}.footer-row{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.footer-row small{color:#b9a9ce}
+    .whats-float{position:fixed;right:20px;bottom:20px;z-index:20;background:#20bd66;color:#fff;border-radius:999px;padding:14px 18px;font-weight:900;box-shadow:0 10px 28px #0003}
+    .empty{grid-column:1/-1;text-align:center;padding:40px;color:var(--muted);background:white;border-radius:18px}
+    @media(max-width:850px){.hero-grid,.local-grid{grid-template-columns:1fr}.hero-art{min-height:260px}.grid{grid-template-columns:repeat(2,1fr)}.navlinks{display:none}}
+    @media(max-width:580px){.nav{height:66px}.brand{font-size:1.15rem}.nav>.btn{padding:9px 12px;font-size:.82rem}.hero{padding:48px 0 38px}.hero-grid{gap:25px}.hero-art{min-height:220px}.benefits{grid-template-columns:1fr}.grid,.how-grid{grid-template-columns:1fr}.product-visual{height:180px}section{padding:44px 0}.toolbar{align-items:stretch}.search{max-width:none}.filters{overflow-x:auto;flex-wrap:nowrap;padding-bottom:5px}.filter{white-space:nowrap}.whats-float{right:12px;bottom:12px;padding:12px 15px;font-size:.9rem}}
+  </style>
+</head>
+<body>
+  <div class="top">✨ Achadinhos que facilitam sua rotina — de Tatuí para você!</div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#inicio"><span class="brand-mark">D</span> Danny Shop</a>
+      <nav class="navlinks"><a href="#produtos">Achadinhos</a><a href="#como-comprar">Como comprar</a><a href="#sobre">Sobre a loja</a></nav>
+      <a class="btn small" href="https://wa.me/5515981557164?text=Ol%C3%A1%2C%20Danny%20Shop!%20Quero%20conhecer%20os%20achadinhos." target="_blank" rel="noopener">Fale conosco ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">Seu cantinho dos bons achados</span>
+          <h1>Achadinhos incríveis para deixar seu dia <span style="color:var(--purple)">mais prático!</span></h1>
+          <p>Na Danny Shop você encontra ideias criativas para casa, beleza, tecnologia e muito mais. Uma seleção especial de produtos para quem ama descobrir coisas úteis e estilosas.</p>
+          <div class="hero-actions"><a class="btn" href="#produtos">Ver produtos ↓</a><a class="btn light" href="https://wa.me/5515981557164?text=Ol%C3%A1!%20Vim%20pelo%20site%20Danny%20Shop." target="_blank" rel="noopener">Comprar pelo WhatsApp</a></div>
+        </div>
+        <div class="hero-art" aria-label="Ilustração de sacola de compras e presentes"><span class="float one">💜 Bons achados</span><span class="hero-emoji">🛍️</span><span class="float two">✨ Danny Shop</span></div>
+      </div>
+    </section>
+
+    <div class="wrap benefits">
+      <div class="benefit"><span>📍</span><div><b>Em Tatuí - SP</b><small>Atendimento local pelo WhatsApp</small></div></div>
+      <div class="benefit"><span>💬</span><div><b>Compra fácil</b><small>Tire dúvidas antes de pedir</small></div></div>
+      <div class="benefit"><span>🛒</span><div><b>Achadinhos variados</b><small>Novidades para vários momentos</small></div></div>
+    </div>
+
+    <section id="produtos">
+      <div class="wrap">
+        <div class="section-head"><span class="eyebrow">Escolha seu próximo achado</span><h2>Achadinhos da Danny Shop</h2><p>Explore as sugestões e consulte detalhes e disponibilidade pelo WhatsApp.</p></div>
+        <div class="toolbar">
+          <input class="search" id="search" type="search" placeholder="Buscar produto..." aria-label="Buscar produto">
+          <div class="filters" id="filters">
+            <button class="filter active" data-category="Todos">Todos</button>
+            <button class="filter" data-category="Casa">Casa</button>
+            <button class="filter" data-category="Tecnologia">Tecnologia</button>
+            <button class="filter" data-category="Beleza">Beleza</button>
+            <button class="filter" data-category="Acessórios">Acessórios</button>
+            <button class="filter" data-category="Pet">Pet</button>
+          </div>
+        </div>
+        <div class="grid" id="productGrid" aria-live="polite"></div>
+        <div class="notice"><strong>Importante:</strong> os produtos e preços exibidos nesta versão são exemplos fictícios para apresentação da loja. Consulte pelo WhatsApp os produtos reais, valores, estoque, formas de pagamento, entrega e retirada em Tatuí - SP antes de comprar.</div>
+      </div>
+    </section>
+
+    <section id="como-comprar" style="background:#f1ebfa">
+      <div class="wrap">
+        <div class="section-head"><span class="eyebrow">Simples e direto</span><h2>Como comprar?</h2><p>Escolha seu achadinho e fale com a gente.</p></div>
+        <div class="how-grid">
+          <div class="step"><i>1</i><strong>Escolha o produto</strong><p>Navegue pelas categorias e encontre o item que chamou sua atenção.</p></div>
+          <div class="step"><i>2</i><strong>Chame no WhatsApp</strong><p>Clique em “Consultar pelo WhatsApp” para enviar o produto escolhido.</p></div>
+          <div class="step"><i>3</i><strong>Combine seu pedido</strong><p>Confirme preço, disponibilidade, pagamento e entrega diretamente com a Danny Shop.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="local" id="sobre">
+      <div class="wrap local-grid">
+        <div><span class="eyebrow" style="background:#ffffff20;color:#f1ddff">Danny Shop • Tatuí</span><h2>Achadinhos pertinho de você!</h2><p>A Danny Shop é uma vitrine online de produtos variados para quem gosta de praticidade, criatividade e boas descobertas. Nosso atendimento é feito pelo WhatsApp, com foco em Tatuí, no interior de São Paulo.</p><a class="btn light" href="https://wa.me/5515981557164?text=Ol%C3%A1%2C%20Danny%20Shop!%20Gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener">Conversar com a loja ↗</a></div>
+        <div class="local-card"><strong>📍 Atendimento em Tatuí - SP</strong><p>Consulte as opções de entrega, retirada e atendimento para sua região diretamente pelo WhatsApp.</p><p>💜 Danny Shop — seu próximo achadinho pode estar aqui!</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap footer-row"><div><strong style="color:white;font-size:1.2rem">Danny Shop 💜</strong><br><small>Achadinhos e novidades em Tatuí - SP</small></div><small>© <span id="year"></span> Danny Shop. Todos os direitos reservados.</small></div></footer>
+  <a class="whats-float" href="https://wa.me/5515981557164?text=Ol%C3%A1%2C%20Danny%20Shop!%20Vim%20pelo%20site." target="_blank" rel="noopener" aria-label="Falar com a Danny Shop pelo WhatsApp">☏ WhatsApp</a>
+
+  <script>
+    // Catálogo demonstrativo: substitua nomes, preços e descrições quando definir os produtos reais.
+    const products = [
+      {name:"Organizador giratório multiuso",category:"Casa",price:39.90,emoji:"🧺",tag:"Mais praticidade",desc:"Uma ideia versátil para organizar itens da cozinha, banheiro ou bancada."},
+      {name:"Luminária LED decorativa",category:"Casa",price:59.90,emoji:"💡",tag:"Para decorar",desc:"Um toque aconchegante para deixar seu cantinho ainda mais especial."},
+      {name:"Mini liquidificador portátil",category:"Casa",price:89.90,emoji:"🥤",tag:"Dia a dia",desc:"Sugestão compacta para preparar bebidas e receitas rápidas."},
+      {name:"Fone Bluetooth sem fio",category:"Tecnologia",price:119.90,emoji:"🎧",tag:"Conectividade",desc:"Uma opção prática para ouvir músicas, podcasts e atender chamadas."},
+      {name:"Suporte articulado para celular",category:"Tecnologia",price:34.90,emoji:"📱",tag:"Útil e compacto",desc:"Ajuda a posicionar o celular para vídeos, chamadas e estudos."},
+      {name:"Massageador facial",category:"Beleza",price:49.90,emoji:"🧖‍♀️",tag:"Autocuidado",desc:"Um acessório para complementar seus momentos de cuidado pessoal."},
+      {name:"Kit nécessaire organizadora",category:"Acessórios",price:44.90,emoji:"👝",tag:"Para levar",desc:"Uma forma prática de guardar maquiagem, higiene e pequenos objetos."},
+      {name:"Bolsa transversal casual",category:"Acessórios",price:79.90,emoji:"👜",tag:"Estilo",desc:"Modelo versátil para passeios, compromissos e rotina."},
+      {name:"Brinquedo interativo para pets",category:"Pet",price:29.90,emoji:"🐾",tag:"Para seu pet",desc:"Uma sugestão divertida para enriquecer a brincadeira do seu companheiro."},
+      {name:"Câmera de segurança Wi-Fi",category:"Tecnologia",price:189.90,emoji:"📷",tag:"Tecnologia",desc:"Sugestão de item para monitoramento residencial; confira especificações antes da compra."},
+      {name:"Kit potes herméticos",category:"Casa",price:69.90,emoji:"🍱",tag:"Organização",desc:"Ajuda a organizar mantimentos e deixar a cozinha mais funcional."},
+      {name:"Escova secadora modeladora",category:"Beleza",price:149.90,emoji:"💇‍♀️",tag:"Queridinho",desc:"Acessório de beleza; verifique voltagem e características do modelo disponível."}
+    ];
+    let activeCategory = "Todos";
+    const grid = document.getElementById("productGrid");
+    const search = document.getElementById("search");
+    const money = value => value.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
+    function render(){
+      const term = search.value.trim().toLocaleLowerCase("pt-BR");
+      const shown = products.filter(p => (activeCategory==="Todos" || p.category===activeCategory) && (p.name+" "+p.category+" "+p.desc).toLocaleLowerCase("pt-BR").includes(term));
+      if(!shown.length){grid.innerHTML='<div class="empty">Não encontramos produtos com essa busca. Tente outro termo ou categoria. 💜</div>';return;}
+      grid.innerHTML = shown.map(p => {
+        const message = `Olá, Danny Shop! Tenho interesse neste produto: ${p.name}. Vi no site por ${money(p.price)}. Esse valor é ilustrativo; poderia me informar o preço real, a disponibilidade e as opções de entrega em Tatuí?`;
+        const link = "https://wa.me/5515981557164?text="+encodeURIComponent(message);
+        return `<article class="product"><div class="product-visual"><span class="tag">${p.tag}</span><span class="product-emoji" aria-hidden="true">${p.emoji}</span></div><div class="product-body"><span class="category">${p.category}</span><h3>${p.name}</h3><p>${p.desc}</p><div class="price">${money(p.price)} <small>preço ilustrativo</small></div><a class="btn small" href="${link}" target="_blank" rel="noopener">Consultar pelo WhatsApp ↗</a></div></article>`;
+      }).join("");
+    }
+    document.getElementById("filters").addEventListener("click",e=>{
+      const btn=e.target.closest("button[data-category]");if(!btn)return;
+      activeCategory=btn.dataset.category;
+      document.querySelectorAll(".filter").forEach(b=>b.classList.toggle("active",b===btn));
+      render();
+    });
+    search.addEventListener("input",render);
+    document.getElementById("year").textContent=new Date().getFullYear();
+    render();
+  </script>
+</body>
+</html>
